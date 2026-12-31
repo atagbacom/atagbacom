@@ -5,7 +5,7 @@
 # Àtagbà
 
 **Moderniser votre activité, pas à pas.**  
-*Plus qu'une idée, un héritage.*
+*Plus qu'une idée, un héritage !*
 
 [![Site Web](https://img.shields.io/badge/Site_Web-atagba.com-f2a32f?style=flat-square&logo=googlechrome&logoColor=white)](https://atagba.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-+229_01_65_66_94_94-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/2290165669494)
